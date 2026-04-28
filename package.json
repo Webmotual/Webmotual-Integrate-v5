@@ -1,0 +1,27 @@
+{
+  "name": "webmotual-integrate-v5",
+  "private": true,
+  "version": "5.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy:web3": "node web3/contracts/deploy-scripts/deploy.js"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "firebase": "^10.12.5",
+    "zustand": "^4.5.5",
+    "framer-motion": "^11.11.17",
+    "lucide-react": "^0.453.0",
+    "ethers": "^6.13.2",
+    "@walletconnect/modal": "^2.6.2",
+    "ipfs-http-client": "^60.0.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
